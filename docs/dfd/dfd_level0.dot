@@ -1,0 +1,16 @@
+digraph G {
+  layout=neato; splines=true; overlap=false; pad=0.5; bgcolor="white"; sep="+20";
+  labelloc=t; fontname="Helvetica-Bold"; fontsize=22; label="FinGuard - Data Flow Diagram, Level 0 (Context Diagram)";
+  node [fontname="Helvetica", fontsize=13];
+  edge [fontname="Helvetica", fontsize=10.5, arrowsize=0.9, penwidth=1.6];
+  Customer [shape=box, style="filled", fillcolor="#DBEAFE", penwidth=2.5, width=1.7, height=0.8, fontsize=16, pos="0,3!", label=<<B>Customer</B>>];
+  Analyst [shape=box, style="filled", fillcolor="#DCFCE7", penwidth=2.5, width=1.7, height=0.8, fontsize=16, pos="13,3!", label=<<B>Analyst</B>>];
+  Admin [shape=box, style="filled", fillcolor="#EDE9FE", penwidth=2.5, width=1.7, height=0.8, fontsize=16, pos="6.5,-1.2!", label=<<B>Admin</B>>];
+  P0 [shape=box, style="rounded,filled", fillcolor="#DCFCE7", penwidth=3, width=3.6, height=1.9, fontsize=18, pos="6.5,3!", label=<<B>0</B><BR/><B>FinGuard</B><BR/><B>Fraud Detection System</B>>];
+  Customer -> P0 [color="#2563EB", fontcolor="#2563EB", label="login credentials\ntransfer request\naccount / transaction queries"];
+  P0 -> Customer [color="#2563EB", fontcolor="#2563EB", label="access token + role\ntransfer result (confirmed / rejected)\nbalances and transaction history"];
+  Analyst -> P0 [color="#15803D", fontcolor="#15803D", label="login credentials\nalert review decisions\nsearch filters / export requests"];
+  P0 -> Analyst [color="#15803D", fontcolor="#15803D", label="access token + role\nalerts and case details\ndashboard statistics, transactions, CSV"];
+  Admin -> P0 [color="#7C3AED", fontcolor="#7C3AED", label="login credentials\nrule changes (threshold, on/off)\ncustomer registration data\naudit-log requests"];
+  P0 -> Admin [color="#7C3AED", fontcolor="#7C3AED", label="access token + role\nfraud rules, new-customer confirmation\naudit log and statistics"];
+}

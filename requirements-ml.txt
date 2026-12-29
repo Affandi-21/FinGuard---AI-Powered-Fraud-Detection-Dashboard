@@ -1,0 +1,5 @@
+# Only for training the models yourself (app/ml/train.py) and for the Kaggle benchmark. FinGuard runs without them.
+numpy
+pandas
+scikit-learn
+xgboost

@@ -1,0 +1,10 @@
+.env
+venv/
+finguard/
+__pycache__/
+*.pyc
+.pytest_cache/
+node_modules/
+models/finguard_models.json
+models/*.joblib
+data/creditcard.csv

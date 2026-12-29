@@ -1,0 +1,14 @@
+fastapi
+uvicorn
+sqlalchemy>=2
+psycopg2-binary
+pymongo
+dnspython
+python-jose
+bcrypt
+pydantic>=2
+python-dotenv
+faker
+pytest
+httpx
+mongomock

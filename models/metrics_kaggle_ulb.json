@@ -1,0 +1,48 @@
+{
+  "dataset": "kaggle_ulb",
+  "version": "20261222-072221",
+  "train_rows": 198608,
+  "test_rows": 85118,
+  "train_fraud": 331,
+  "test_fraud": 142,
+  "contamination": 0.02,
+  "split": "30% of the transactions held out",
+  "models": {
+    "isolation_forest": {
+      "label": "Isolation Forest",
+      "precision": 0.0604,
+      "recall": 0.7394,
+      "f1": 0.1116,
+      "pr_auc": 0.1097,
+      "threshold": 0.5368,
+      "true_positives": 105,
+      "false_positives": 1634,
+      "false_negatives": 37,
+      "true_negatives": 83342
+    },
+    "random_forest": {
+      "label": "Random Forest",
+      "precision": 0.963,
+      "recall": 0.7324,
+      "f1": 0.832,
+      "pr_auc": 0.8303,
+      "threshold": 0.5,
+      "true_positives": 104,
+      "false_positives": 4,
+      "false_negatives": 38,
+      "true_negatives": 84972
+    },
+    "xgboost": {
+      "label": "XGBoost",
+      "precision": 0.9558,
+      "recall": 0.7606,
+      "f1": 0.8471,
+      "pr_auc": 0.8221,
+      "threshold": 0.5,
+      "true_positives": 108,
+      "false_positives": 5,
+      "false_negatives": 34,
+      "true_negatives": 84971
+    }
+  }
+}

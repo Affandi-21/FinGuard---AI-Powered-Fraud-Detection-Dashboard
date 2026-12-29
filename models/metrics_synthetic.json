@@ -1,0 +1,79 @@
+{
+  "dataset": "synthetic",
+  "version": "20261222-090814",
+  "features": [
+    "amount",
+    "hour_of_day",
+    "txns_last_hour",
+    "amount_to_avg_ratio",
+    "new_city",
+    "new_device",
+    "transfers_last_10min",
+    "share_of_recent_deposit"
+  ],
+  "train_rows": 69718,
+  "test_rows": 30733,
+  "train_fraud": 85,
+  "test_fraud": 40,
+  "contamination": 0.02,
+  "split": "30% of the accounts held out",
+  "models": {
+    "isolation_forest": {
+      "label": "Isolation Forest",
+      "precision": 0.0486,
+      "recall": 0.775,
+      "f1": 0.0914,
+      "pr_auc": 0.2504,
+      "threshold": 0.6019,
+      "true_positives": 31,
+      "false_positives": 607,
+      "false_negatives": 9,
+      "true_negatives": 30086,
+      "recall_by_rule": {
+        "R1": 1.0,
+        "R2": 0.875,
+        "R3": 0.0,
+        "R4": 1.0
+      },
+      "trained_here": false
+    },
+    "random_forest": {
+      "label": "Random Forest",
+      "precision": 1.0,
+      "recall": 0.95,
+      "f1": 0.9744,
+      "pr_auc": 1.0,
+      "threshold": 0.5,
+      "true_positives": 38,
+      "false_positives": 0,
+      "false_negatives": 2,
+      "true_negatives": 30693,
+      "recall_by_rule": {
+        "R1": 1.0,
+        "R2": 0.75,
+        "R3": 1.0,
+        "R4": 1.0
+      },
+      "trained_here": false
+    },
+    "xgboost": {
+      "label": "XGBoost",
+      "precision": 0.6034,
+      "recall": 0.875,
+      "f1": 0.7143,
+      "pr_auc": 0.8264,
+      "threshold": 0.5,
+      "true_positives": 35,
+      "false_positives": 23,
+      "false_negatives": 5,
+      "true_negatives": 30670,
+      "recall_by_rule": {
+        "R1": 1.0,
+        "R2": 0.375,
+        "R3": 1.0,
+        "R4": 1.0
+      },
+      "trained_here": false
+    }
+  }
+}
